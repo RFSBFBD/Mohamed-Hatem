@@ -1,0 +1,287 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataPulse - Analytics Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="datapulse.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dark-theme">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-chart-pie text-primary"></i>
+                <span>DataPulse</span>
+            </div>
+            <button class="close-sidebar" id="closeSidebar"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Analytics</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-file-alt"></i>
+                <span>Reports</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>Users</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Settings</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <img src="avatar_11.jpg" alt="User" class="avatar">
+                <div class="user-details">
+                    <span class="user-name">Alex Carter</span>
+                    <span class="user-role">Admin</span>
+                </div>
+            </div>
+            <a href="index.html" class="nav-item" style="margin-top: 1rem; color: var(--text-muted); background: rgba(255,255,255,0.05);">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Portfolio</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search analytics, users, reports...">
+                </div>
+            </div>
+            
+            <div class="topbar-right">
+                <button class="icon-btn theme-toggle" id="themeToggle" title="Toggle Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <div class="notification-wrapper">
+                    <button class="icon-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-container">
+            <div class="page-header">
+                <div>
+                    <h1>Overview</h1>
+                    <p class="text-muted">Welcome back! Here's what's happening with your platform today.</p>
+                </div>
+                <div class="date-picker">
+                    <i class="far fa-calendar-alt"></i>
+                    <span>Last 30 Days</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+                <!-- Card 1 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-primary-light">
+                            <i class="fas fa-users text-primary"></i>
+                        </div>
+                        <span class="trend positive"><i class="fas fa-arrow-up"></i> 12.5%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>24,592</h3>
+                        <p>Total Users</p>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-success-light">
+                            <i class="fas fa-bolt text-success"></i>
+                        </div>
+                        <span class="trend positive"><i class="fas fa-arrow-up"></i> 8.2%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>142,300</h3>
+                        <p>Active Sessions</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-warning-light">
+                            <i class="fas fa-filter text-warning"></i>
+                        </div>
+                        <span class="trend positive"><i class="fas fa-arrow-up"></i> 4.1%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>18.4%</h3>
+                        <p>Conversion Rate</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <div class="kpi-icon bg-danger-light">
+                            <i class="fas fa-wallet text-danger"></i>
+                        </div>
+                        <span class="trend negative"><i class="fas fa-arrow-down"></i> 2.4%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>$84,250</h3>
+                        <p>Total Revenue</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-grid">
+                <!-- Main Chart -->
+                <div class="chart-card main-chart">
+                    <div class="card-header">
+                        <h2>Traffic Over Time</h2>
+                        <button class="icon-btn"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="trafficChart"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Secondary Chart -->
+                <div class="chart-card">
+                    <div class="card-header">
+                        <h2>Traffic Sources</h2>
+                        <button class="icon-btn"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    <div class="chart-container pie-container">
+                        <canvas id="sourcesChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Section (Table & Bar Chart) -->
+            <div class="bottom-grid">
+                <!-- Data Table -->
+                <div class="table-card">
+                    <div class="card-header">
+                        <h2>Recent User Activity</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>User</th>
+                                    <th>Plan</th>
+                                    <th>Status</th>
+                                    <th>Last Active</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <img src="avatar_32.jpg" alt="User">
+                                            <div>
+                                                <span class="name">Sarah Jenkins</span>
+                                                <span class="email">sarah.j@example.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge-plan pro">Pro</span></td>
+                                    <td><span class="status active">Online</span></td>
+                                    <td>Just now</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <img src="avatar_12.jpg" alt="User">
+                                            <div>
+                                                <span class="name">Michael Chen</span>
+                                                <span class="email">m.chen@example.com</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge-plan enterprise">Enterprise</span></td>
+                                    <td><span class="status inactive">Offline</span></td>
+                                    <td>2 hrs ago</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <img src="avatar_5.jpg" alt="User">
+                                            <div>
+                                                <span class="name">Emma Watson</span>
+                                                <span class="email">emma@startup.io</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge-plan basic">Basic</span></td>
+                                    <td><span class="status active">Online</span></td>
+                                    <td>5 mins ago</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <img src="avatar_60.jpg" alt="User">
+                                            <div>
+                                                <span class="name">David Miller</span>
+                                                <span class="email">david.m@agency.co</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge-plan pro">Pro</span></td>
+                                    <td><span class="status active">Online</span></td>
+                                    <td>15 mins ago</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Bar Chart -->
+                <div class="chart-card">
+                    <div class="card-header">
+                        <h2>User Acquisition</h2>
+                        <button class="icon-btn"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="acquisitionChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="datapulse.js"></script>
+</body>
+</html>
+
+

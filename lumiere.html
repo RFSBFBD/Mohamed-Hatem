@@ -1,0 +1,458 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Dining | Fine Dining Restaurant</title>
+    
+    <!-- Fonts: Cormorant Garamond for headings, Lato for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="lumiere.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Lumière</a>
+            
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#chef">The Chef</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="#reservation" class="btn btn-outline">Book a Table</a>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <button class="close-menu"><i class="fas fa-times"></i></button>
+        <ul class="mobile-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#chef">The Chef</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#reservation" class="btn btn-solid" style="margin-top: 1rem;">Book a Table</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <img src="lumiere_hero.jpg" alt="Lumière Dining" class="hero-bg">
+        
+        <div class="hero-content reveal fade-up">
+            <h4 class="hero-subtitle">Est. 2018</h4>
+            <h1 class="hero-title">Lumière Dining</h1>
+            <p class="hero-tagline">Where culinary artistry meets timeless elegance</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-outline">View Menu</a>
+                <a href="#reservation" class="btn btn-solid">Reserve a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-text reveal fade-right">
+                <span class="section-subtitle">Our Story</span>
+                <h2 class="section-title">A Modern Fine Dining Experience</h2>
+                <p>Lumière Dining is a modern fine dining experience inspired by French culinary traditions and global innovation. Our philosophy blends art, flavor, and emotion into every dish.</p>
+                <p>Located in the heart of the city, we source only the finest seasonal ingredients to craft a menu that celebrates the purity of nature. From the elegant ambiance to our meticulously curated wine cellar, every detail is designed to create an unforgettable culinary journey.</p>
+                <img src="lumiere_signature.svg" alt="Chef Signature" class="signature">
+            </div>
+            <div class="about-images reveal fade-left">
+                <div class="img-wrapper main-img">
+                    <img src="lumiere_ambiance.jpg" alt="Restaurant Ambiance">
+                </div>
+                <div class="img-wrapper offset-img">
+                    <img src="lumiere_dish1.jpg" alt="Gourmet Dish">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="text-center reveal fade-up">
+                <span class="section-subtitle">Culinary Masterpieces</span>
+                <h2 class="section-title">Signature Menu</h2>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Starters -->
+                <div class="menu-category reveal fade-up" style="transition-delay: 0.1s;">
+                    <h3 class="category-title">Starters</h3>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Truffle Burrata</h4>
+                            <span class="item-price">$18</span>
+                        </div>
+                        <p class="item-desc">Fresh Italian burrata, shaved black truffle, heirloom tomatoes, aged balsamic</p>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Seared Scallops</h4>
+                            <span class="item-price">$24</span>
+                        </div>
+                        <p class="item-desc">Hokkaido scallops, cauliflower purée, crispy pancetta, sage brown butter</p>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Foie Gras Toast</h4>
+                            <span class="item-price">$28</span>
+                        </div>
+                        <p class="item-desc">Pan-seared foie gras, toasted brioche, fig compote, port wine reduction</p>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="menu-category reveal fade-up" style="transition-delay: 0.2s;">
+                    <h3 class="category-title">Main Courses</h3>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Wagyu Beef Tenderloin</h4>
+                            <span class="item-price">$58</span>
+                        </div>
+                        <p class="item-desc">A5 Japanese Wagyu, truffle potato mille-feuille, asparagus, red wine jus</p>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Herb Crusted Salmon</h4>
+                            <span class="item-price">$42</span>
+                        </div>
+                        <p class="item-desc">Wild-caught Atlantic salmon, lemon risotto, charred broccolini, beurre blanc</p>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Wild Mushroom Risotto</h4>
+                            <span class="item-price">$36</span>
+                        </div>
+                        <p class="item-desc">Arborio rice, porcini mushrooms, parmigiano-reggiano, white truffle oil (V)</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-category reveal fade-up" style="transition-delay: 0.3s;">
+                    <h3 class="category-title">Desserts</h3>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Vanilla Crème Brûlée</h4>
+                            <span class="item-price">$16</span>
+                        </div>
+                        <p class="item-desc">Madagascar vanilla bean custard, caramelized sugar crust, fresh berries</p>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Chocolate Soufflé</h4>
+                            <span class="item-price">$18</span>
+                        </div>
+                        <p class="item-desc">Valrhona dark chocolate, grand marnier center, vanilla bean ice cream</p>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-name">Pistachio Cheesecake</h4>
+                            <span class="item-price">$15</span>
+                        </div>
+                        <p class="item-desc">Sicilian pistachio mascarpone, graham crust, raspberry coulis</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="#" class="btn btn-outline">Download Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Section -->
+    <section class="chef" id="chef">
+        <div class="container chef-container">
+            <div class="chef-image reveal fade-right">
+                <img src="lumiere_chef.jpg" alt="Chef Antoine Laurent">
+            </div>
+            <div class="chef-text reveal fade-left">
+                <span class="section-subtitle">Meet The Mastermind</span>
+                <h2 class="section-title">Chef Antoine Laurent</h2>
+                <h4 class="chef-experience">French Michelin-Trained Chef | 15+ Years Experience</h4>
+                <p>"Cooking is an art, but baking is a science. At Lumière, we combine the strict discipline of French culinary technique with the boundless creativity of modern gastronomy."</p>
+                <p>Trained in Paris under legendary culinary masters, Chef Antoine brings his relentless pursuit of perfection to every plate. He believes that true luxury lies in simplicity and the extraordinary quality of ingredients.</p>
+                <div class="chef-socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="reservation-bg"></div>
+        <div class="container reservation-container reveal fade-up">
+            <div class="reservation-box">
+                <div class="text-center">
+                    <span class="section-subtitle" style="color: var(--primary);">Secure Your Table</span>
+                    <h2 class="section-title" style="color: #fff;">Make a Reservation</h2>
+                </div>
+                
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <select id="time" required>
+                                <option value="" disabled selected>Select Time</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="21:00">9:00 PM</option>
+                                <option value="22:00">10:00 PM</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Guests</label>
+                            <select id="guests" required>
+                                <option value="1">1 Person</option>
+                                <option value="2" selected>2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5+ People</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-solid w-100">Confirm Reservation</button>
+                </form>
+                
+                <div class="success-message" id="successMessage" style="display: none;">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Reservation Confirmed!</h3>
+                    <p>We look forward to hosting you at Lumière Dining.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="text-center reveal fade-up">
+                <span class="section-subtitle">Visual Journey</span>
+                <h2 class="section-title">The Gallery</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item reveal fade-up">
+                    <img src="lumiere_dish2.jpg" alt="Restaurant Dish">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal fade-up" style="transition-delay: 0.1s;">
+                    <img src="lumiere_interior.jpg" alt="Restaurant Interior">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal fade-up" style="transition-delay: 0.2s;">
+                    <img src="lumiere_dish3.jpg" alt="Gourmet Dish">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal fade-up">
+                    <img src="lumiere_healthy.jpg" alt="Healthy Dish">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal fade-up" style="transition-delay: 0.1s;">
+                    <img src="lumiere_ambiance2.jpg" alt="Restaurant Ambiance">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal fade-up" style="transition-delay: 0.2s;">
+                    <img src="lumiere_dessert.jpg" alt="Dessert">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightboxImg">
+    </div>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="reviews">
+        <div class="container">
+            <div class="text-center reveal fade-up">
+                <span class="section-subtitle">Guest Book</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal fade-up">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"An unforgettable dining experience. Every bite was an explosion of carefully curated flavors. The wagyu beef literally melted in my mouth."</p>
+                    <div class="reviewer">
+                        <img src="avatar_47.jpg" alt="Claire M.">
+                        <div>
+                            <h4>Claire M.</h4>
+                            <span>Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card reveal fade-up" style="transition-delay: 0.1s;">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"Best fine dining in the city. The atmosphere is undeniably elegant without feeling pretentious. The sommelier's recommendations were perfect."</p>
+                    <div class="reviewer">
+                        <img src="avatar_11.jpg" alt="James L.">
+                        <div>
+                            <h4>James L.</h4>
+                            <span>Local Guide</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card reveal fade-up" style="transition-delay: 0.2s;">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Exceptional service and atmosphere. We celebrated our anniversary here and they went above and beyond to make the night special."</p>
+                    <div class="reviewer">
+                        <img src="avatar_32.jpg" alt="Sophia R.">
+                        <div>
+                            <h4>Sophia R.</h4>
+                            <span>Guest</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info reveal fade-right">
+                <span class="section-subtitle">Visit Us</span>
+                <h2 class="section-title">Location & Contact</h2>
+                
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>12 Rue de Lumière<br>75008 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Reservations</h4>
+                            <p>+33 1 45 67 89 00</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>reservations@lumieredining.com</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="far fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon–Sun: 6:00 PM – 12:00 AM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-map reveal fade-left">
+                <!-- Map placeholder -->
+                <div class="map-placeholder">
+                    <img src="lumiere_map.jpg" alt="Map Location" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.7;">
+                    <div class="map-overlay">
+                        <i class="fas fa-map-pin"></i>
+                        <span>View on Google Maps</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2 class="nav-logo">Lumière</h2>
+                    <p style="color: var(--text-muted); margin-top: 1rem; font-style: italic;">Where culinary artistry meets timeless elegance.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#chef">The Chef</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-socials">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumière Dining. All rights reserved.</p>
+                <p>Designed by <a href="index.html" style="color: var(--primary);">Mohamed Hatem Mubarak</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="lumiere.js"></script>
+</body>
+</html>
+
+

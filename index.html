@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Hatem Mubarak | UI/UX Designer & Frontend Developer</title>
+    <meta name="description" content="I design user-friendly websites that help businesses grow. Freelance UI/UX Designer and Frontend Developer.">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="bg-glow"></div>
+    <div class="bg-glow-2"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="logo.jpeg" alt="Logo" class="logo-img">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="#projects" data-i18n="nav_work">Work</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <button id="langToggle" class="lang-btn">عربي</button>
+                <a href="https://wa.me/201550240271" target="_blank" class="btn btn-primary header-wa">
+                    <i class="fab fa-whatsapp"></i> <span data-i18n="nav_whatsapp">Contact on WhatsApp</span>
+                </a>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text reveal">
+                <h1 data-i18n="hero_title">I design <span class="text-gradient">user-friendly</span> websites that help businesses grow.</h1>
+                <p data-i18n="hero_desc">Hi, I'm Mohamed Hatem Mubarak. A freelance UI/UX Designer & Frontend Developer specializing in conversion-focused digital experiences.</p>
+                <div class="hero-btns">
+                    <a href="https://wa.me/201550240271" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> <span data-i18n="hero_whatsapp">Contact on WhatsApp</span>
+                    </a>
+                    <a href="#projects" class="btn btn-outline"><span data-i18n="hero_work">View My Work</span></a>
+                </div>
+            </div>
+            <div class="hero-image-container reveal">
+                <img src="portfolio.png" alt="Mohamed Hatem Mubarak" class="hero-image">
+                <div class="experience-badge">
+                    <h3 data-i18n="exp_years">2+</h3>
+                    <span data-i18n="exp_text">Years Exp.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <div class="section-header reveal">
+            <h2 data-i18n="about_title">About <span class="text-gradient">Me</span></h2>
+        </div>
+        <div class="about-grid">
+            <div class="reveal">
+                <!-- Highlight Value -->
+                <div class="stat-card" style="padding: 3rem;">
+                    <i class="fas fa-lightbulb" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="about_box_title">Problem Solver First</h3>
+                    <p data-i18n="about_box_desc">I don't just push pixels. I uncover user pain points and build strategic interfaces that convert visitors into loyal customers.</p>
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <p data-i18n="about_p1">As a passionate UI/UX Designer and Frontend Developer, I bridge the gap between aesthetic design and functional engineering.</p>
+                <p data-i18n="about_p2">Over the last 2 years, I've honed my skills in creating seamless digital journeys. My approach is rooted in understanding the core business objectives and translating them into intuitive user experiences.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 data-i18n="stat_strategy">Strategy</h3>
+                        <p data-i18n="stat_strategy_d">Research & Analysis</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 data-i18n="stat_design">Design</h3>
+                        <p data-i18n="stat_design_d">Figma & Prototyping</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 data-i18n="stat_code">Code</h3>
+                        <p data-i18n="stat_code_d">Front-end (HTML, CSS, Bootstrap, React.js)</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 data-i18n="stat_growth">Growth</h3>
+                        <p data-i18n="stat_growth_d">Conversion Optimization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="container">
+        <div class="section-header reveal">
+            <h2 data-i18n="services_title">How I Can <span class="text-gradient">Help You</span></h2>
+            <p data-i18n="services_sub">Presenting solutions, not just services. I focus on outcomes that matter to your business.</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <i class="fas fa-pen-nib service-icon"></i>
+                <h3 data-i18n="serv1_title">UI Design</h3>
+                <p data-i18n="serv1_desc">Crafting stunning, modern interfaces that build trust and elevate your brand's perceived value.</p>
+            </div>
+            <div class="service-card reveal">
+                <i class="fas fa-users service-icon"></i>
+                <h3 data-i18n="serv2_title">UX Improvement</h3>
+                <p data-i18n="serv2_desc">Streamlining user flows to reduce friction, keep visitors engaged, and increase completion rates.</p>
+            </div>
+            <div class="service-card reveal">
+                <i class="fas fa-code service-icon"></i>
+                <h3 data-i18n="serv3_title">Frontend Development</h3>
+                <p data-i18n="serv3_desc">Bringing designs to life with clean, responsive, and blazing-fast code that performs perfectly on all devices.</p>
+            </div>
+            <div class="service-card reveal">
+                <i class="fas fa-rocket service-icon"></i>
+                <h3 data-i18n="serv4_title">Landing Page Optimization</h3>
+                <p data-i18n="serv4_desc">Designing highly-focused pages engineered specifically to capture leads and drive sales.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container">
+        <div class="section-header reveal">
+            <h2 data-i18n="projects_title">Featured <span class="text-gradient">Case Studies</span></h2>
+            <p data-i18n="projects_sub">A selection of recent projects showcasing problem-solving and visual design.</p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card reveal" onclick="openModal('project1')">
+                <div class="project-image">
+                    <img src="project1.png" alt="SaaS Landing Page">
+                </div>
+                <div class="project-info">
+                    <span class="project-category" data-i18n="p1_cat">UI/UX & Frontend</span>
+                    <h3 data-i18n="p1_title">SaaS Landing Page</h3>
+                    <p class="project-excerpt" data-i18n="p1_desc">A B2B software company struggled with high bounce rates and low demo signups due to a cluttered, confusing homepage.</p>
+                    <button class="btn btn-outline" style="margin-top: 1.5rem;"><span data-i18n="btn_view">View Project</span></button>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card reveal" onclick="openModal('project2')">
+                <div class="project-image">
+                    <img src="project2.png" alt="Premium Restaurant Website">
+                </div>
+                <div class="project-info">
+                    <span class="project-category" data-i18n="p2_cat">UI/UX Design</span>
+                    <h3 data-i18n="p2_title">Premium Restaurant Website</h3>
+                    <p class="project-excerpt" data-i18n="p2_desc">An upscale restaurant needed a digital presence that matched their real-world elegance and allowed easy online reservations.</p>
+                    <button class="btn btn-outline" style="margin-top: 1.5rem;"><span data-i18n="btn_view">View Project</span></button>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card reveal" onclick="openModal('project3')">
+                <div class="project-image">
+                    <img src="project3.png" alt="Analytics Dashboard UI">
+                </div>
+                <div class="project-info">
+                    <span class="project-category" data-i18n="p3_cat">UX Research & UI Design</span>
+                    <h3 data-i18n="p3_title">Analytics Dashboard UI</h3>
+                    <p class="project-excerpt" data-i18n="p3_desc">Users found the previous data dashboard overwhelming and difficult to extract actionable insights from.</p>
+                    <button class="btn btn-outline" style="margin-top: 1.5rem;"><span data-i18n="btn_view">View Project</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Audit Section -->
+    <section class="container reveal" id="contact">
+        <div class="cta-section">
+            <h2 data-i18n="audit_title">Not sure why your website isn't converting?</h2>
+            <p data-i18n="audit_desc">Let's find out together. I offer a free, no-obligation UX teardown of your current landing page. Get actionable insights to improve your business today.</p>
+            <a href="https://wa.me/201550240271" target="_blank" class="btn btn-primary" style="padding: 1rem 2.5rem; font-size: 1.1rem;">
+                <i class="fab fa-whatsapp"></i> <span data-i18n="audit_btn">Claim Your Free UX Audit</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container">
+        <div class="footer-content reveal">
+            <div class="footer-logo">
+                <a href="#" class="logo">
+                    <img src="logo.jpeg" alt="Logo" class="logo-img">
+                </a>
+                <p class="footer-text" style="margin-top: 0.5rem; font-size: 0.9rem;" data-i18n="footer_slogan">Designing digital success.</p>
+            </div>
+            
+            <div class="contact-info" style="text-align: center;">
+                <p class="footer-text"><i class="fas fa-envelope"></i> hello@mohamedhatem.com</p>
+            </div>
+
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;" class="footer-text">
+            <small data-i18n="footer_rights">&copy; 2026 Mohamed Hatem Mubarak. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-content" id="modalContent">
+                <!-- Dynamically populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Translations & Custom JS -->
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
